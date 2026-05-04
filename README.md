@@ -183,8 +183,8 @@ Your profile is stored in `chrome.storage.local` under the key `userData`. Here 
 {
   "version": "1.0",
   "profile": {
-    "name": "Rahul Sharma",
-    "email": "rahul@example.com",
+    "name": "Aakriti Mehrotra",
+    "email": "aakriti@example.com",
     "phone": "+91 9876543210",
     "dob": "2000-05-15",
     "address": {
@@ -204,14 +204,14 @@ Your profile is stored in `chrome.storage.local` under the key `userData`. Here 
       }
     },
     "social": {
-      "linkedin": "https://linkedin.com/in/rahul",
-      "github": "https://github.com/rahul",
-      "portfolio": "https://rahul.dev",
+      "linkedin": "https://linkedin.com/in/aakriti",
+      "github": "https://github.com/aakriti",
+      "portfolio": "https://aakriti.dev",
       "twitter": "",
       "medium": "",
       "others": []
     },
-    "codingProfiles": ["https://leetcode.com/u/rahul"],
+    "codingProfiles": ["https://leetcode.com/u/aakriti"],
     "education": {
       "tenth": {
         "school": "",
@@ -234,14 +234,14 @@ Your profile is stored in `chrome.storage.local` under the key `userData`. Here 
         "course": "B.Tech",
         "stream": "Computer Science",
         "type": "cgpa",
-        "value": "8.5",
+        "value": "8.8",
         "max": "10",
-        "passingYear": "2024"
+        "passingYear": "2026"
       }
     },
     "experience": [
       {
-        "company": "Acme Corp",
+        "company": "ABC Corp",
         "role": "Software Engineer",
         "from": "2023-07",
         "to": "",
