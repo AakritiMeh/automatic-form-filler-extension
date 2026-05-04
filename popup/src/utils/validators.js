@@ -1,9 +1,3 @@
-// export function validateProfile(profile) {
-//   if (!profile.name || !profile.email) return false;
-//   if (!Array.isArray(profile.codingProfiles)) return false;
-//   return true;
-// }
-
 export function validateProfile(profile) {
   if (!profile || typeof profile !== "object") return false;
   if (!profile.name || !profile.email) return false;
